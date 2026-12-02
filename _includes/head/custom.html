@@ -107,5 +107,11 @@ html body, html body .page, html body .page__content, html body .author__content
 html body .page__content { font-size: 17px !important; line-height: 1.7 !important; }
 html body .page__content h2, html body .page__content h3, html body .page__title { font-family: Inter, "Avenir Next", Arial, sans-serif !important; font-weight: 600 !important; }
 html body .page__content .cp-intro h1 { font-family: "Source Serif 4", Georgia, serif !important; font-weight: 600 !important; }
-html body .page__content img[src$="rover-testbed.png"] { max-width: 420px !important; max-height: 300px !important; object-fit: contain; }
+html body .page__content img.iss-rover-research { max-width:550px !important; max-height:none !important; height:auto !important; }
+.iss-research-tile { transition:box-shadow .18s ease,border-color .18s ease; }
+.iss-research-tile:hover { border-color:#557b69 !important; box-shadow:0 4px 16px rgba(25,60,45,.08); text-decoration:none !important; }
+.iss-landing h2 { margin-bottom:.5rem; }
+.iss-landing .iss-research-tile h3 { color:#24483a; font-weight:600; }
+.page__content details { margin:1rem 0; }
+@media(max-width:600px) { .iss-research-grid { grid-template-columns:1fr !important; } .iss-research-tile img { height:180px !important; } }
 </style>
