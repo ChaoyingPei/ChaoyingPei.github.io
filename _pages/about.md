@@ -48,6 +48,16 @@ I am an Assistant Professor in Mechanical and Aerospace Engineering at [Missouri
   <div><h3>Planetary rover autonomy</h3><p>Our integrated rover platform and Mars-analog testbed connect terrain perception and autonomous navigation research with physical experiments.</p><a href="/research/#planetary-rover-experimental-testbed">Explore the experimental platform →</a></div>
 </div>
 
+## Latest News
+
+- **2026 · Funding** — NASA Missouri Space Grant Consortium (FY2026 Affiliate Award Competition) supports our project, “From Multi-Terrain Robotics to Autonomous Lunar Ice Prospecting.”
+- **2026 · Funding** — NASA Missouri Space Grant Consortium (Affiliates Award Competition for Student-only Funding) supports “Terrain-Adaptive Planetary Rover Navigation for Undergraduate Research Training.”
+- **2026 · Publication** — “Convexifying mean-field control: An occupation-measure and Frank–Wolfe approach” appears in the American Control Conference (ACC) proceedings.
+- **2025 · Publication** — “Optimizing UAV swarm deployment for efficient communication signal strength alignment in disaster scenarios” appears in the AIAA AVIATION Forum and ASCEND proceedings.
+- **2025 · Publication** — “Few-shot learning-enhanced tiered path planning for Mars rover navigation” appears in the ACC proceedings.
+
+[View all news →](/news/)
+
 ## Collaboration
 
 I welcome interdisciplinary research collaborations and inquiries from prospective graduate and undergraduate students.
