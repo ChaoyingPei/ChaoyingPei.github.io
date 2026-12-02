@@ -31,3 +31,30 @@ body { color:#26322e; background:#fff; font-family: -apple-system,BlinkMacSystem
 .cp-feature h3 { margin-top:0; }
 @media(max-width:760px) { .cp-topic-list { grid-template-columns:1fr; } }
 @media(max-width:500px) { .cp-feature { grid-template-columns:1fr; } .cp-gallery img { max-height:230px; } }
+
+/* Refined editorial typography */
+html { font-size: 17px !important; }
+body, .page__content, .sidebar, .greedy-nav, .page__footer {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+.page__content { font-size: 1rem; line-height: 1.72; color: #303934; }
+.page__content p { margin-bottom: 1em; }
+.page__title, .page__content h1, .page__content h2, .page__content h3 {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 600; letter-spacing: -.025em;
+}
+.page__title { font-size: 2.05rem; }
+.page__content h2 { font-size: 1.4rem; line-height: 1.3; margin-top: 2rem; }
+.page__content h3 { font-size: 1.08rem; line-height: 1.4; }
+.page__content .cp-intro h1 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; letter-spacing: -.035em; font-size: clamp(30px, 4vw, 46px); }
+.cp-intro .cp-lead { font-size: 1.02rem; }
+.cp-topic p { font-size: .88rem; }
+.page__content a:not(.btn) { text-decoration: none; }
+.page__content a:not(.btn):hover { text-decoration: underline; }
+.greedy-nav a { font-size: .9rem; font-weight: 500; }
+.author__name { font-size: 1rem; font-weight: 600; }
+.author__bio { font-size: .84rem; line-height: 1.55; }
+.page__content figcaption { font-size: .78rem; line-height: 1.5; }
+@media(max-width:600px) { html { font-size:16px !important; } }
