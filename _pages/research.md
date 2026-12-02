@@ -35,6 +35,21 @@ Our research explores:
 
 Planetary rover navigation provides a motivating application for integrating perception, planning, and control.
 
+### Planetary Rover Experimental Testbed
+
+<div style="display: flex; flex-wrap: wrap; gap: 2%; align-items: flex-start;">
+  <figure style="flex: 1 1 220px; margin: 0 0 1em;">
+    <img src="{{ '/images/rover-testbed.jpg' | relative_url }}" alt="Planetary rover in a Mars-analog terrain testbed" style="width: 100%; height: auto; border-radius: 4px;" loading="lazy">
+    <figcaption>Mars-analog terrain testbed.</figcaption>
+  </figure>
+  <figure style="flex: 1 1 220px; margin: 0 0 1em;">
+    <img src="{{ '/images/rover-platform.jpg' | relative_url }}" alt="Integrated four-wheel rover research platform" style="width: 100%; height: auto; border-radius: 4px;" loading="lazy">
+    <figcaption>Integrated rover research platform.</figcaption>
+  </figure>
+</div>
+
+Our custom-built rover platform and Mars-analog terrain testbed support research in terrain perception, sensor fusion, and autonomous navigation.
+
 ## Space Systems and Aerospace Autonomy
 
 Space missions require reliable decisions under uncertain dynamics, limited observation opportunities, and operational constraints. We investigate optimization and data-driven modeling approaches to improve the autonomy of spacecraft and distributed space systems.
