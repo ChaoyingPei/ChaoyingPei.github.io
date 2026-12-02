@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "ISS Lab | Research Group"
+title: "ISS Lab — Research Group"
 permalink: /team/
 author_profile: true
 ---
