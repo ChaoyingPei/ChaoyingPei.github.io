@@ -21,11 +21,9 @@ Assistant Professor, Department of Mechanical and Aerospace Engineering, Missour
 
 ## Undergraduate Researchers
 
-The following undergraduate researchers contribute to the Planetary Rover Autonomy Project, which integrates terrain perception, mapping, path planning, and rover experiments.
-
-- **Jesse Ouyang**
-- **Thi Thao Dau**
-- **Zachary Wrensch**
+- **Jesse Ouyang** — Planetary Rover Autonomy Project.
+- **Thi Thao Dau** — Planetary Rover Autonomy Project.
+- **Zachary Wrensch** — Hardware development, working with Mina Khalilzadeh Fathi.
 
 ## Former Undergraduate Researchers
 
