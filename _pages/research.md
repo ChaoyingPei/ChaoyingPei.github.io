@@ -44,8 +44,8 @@ Planetary rover navigation provides a motivating application for integrating per
 
 ### Planetary Rover Experimental Testbed
 
-<figure style="display:block;width:100%;max-width:420px;margin:1rem auto 1.5rem;text-align:center;">
-  <img src="/images/rover-testbed.png" alt="Planetary rover and Mars-analog terrain testbed" width="420" style="display:block;width:100%;max-width:420px;max-height:300px;height:auto;object-fit:contain;margin:0 auto;border-radius:5px;">
+<figure style="display:block;width:100%;max-width:550px;margin:1rem auto 1.5rem;text-align:center;">
+  <img src="/images/rover-testbed.png" alt="Planetary rover and Mars-analog terrain testbed" width="550" class="iss-rover-research" style="display:block;width:100%;max-width:550px;height:auto;margin:0 auto;border-radius:5px;">
   <figcaption style="font-size:0.8rem;color:#52635b;margin-top:0.5rem;">Integrated rover platform and Mars-analog terrain testbed.</figcaption>
 </figure>
 
