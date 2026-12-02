@@ -29,10 +29,10 @@ redirect_from:
 
 ## Research Funding
 
-- 2026 — *Building an Intelligent and Autonomous Path Planning System for Mars Rover Using Multi-Modal Data Fusion and Transfer Learning*. Research and Innovation Seed Funding Program, Missouri S&T. PI; $15,000.
-- 2026 — *Terrain-Adaptive Planetary Rover Navigation for Undergraduate Research Training*. NASA Missouri Space Grant Consortium. PI; $6,000.
+- *Building an Intelligent and Autonomous Path Planning System for Mars Rover Using Multi-Modal Data Fusion and Transfer Learning*. OVCRI Research and Innovation Seed Funding Program, Missouri S&T. PI; $15,000.
+- 2026 — *Terrain-Adaptive Planetary Rover Navigation for Undergraduate Research Training*. NASA Missouri Space Grant Consortium, 2026 Affiliates Award Competition for Student-only Funding. PI; $6,000.
 
-- 2026 — *From Multi-Terrain Robotics to Autonomous Lunar Ice Prospecting*. NASA Missouri Space Grant Consortium (MOSGC), Competitive Award. PI; $9,990.
+- 2026 — *From Multi-Terrain Robotics to Autonomous Lunar Ice Prospecting*. NASA Missouri Space Grant Consortium (MOSGC), FY2026 Affiliate Award Competition. PI; $9,990.
 
 ## Publications
 
