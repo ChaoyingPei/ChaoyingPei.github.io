@@ -18,6 +18,8 @@ Assistant Professor, Department of Mechanical and Aerospace Engineering, Missour
 ## Undergraduate Researchers
 
 - **Jesse Ouyang**
+- **Thi Thao Dau**
+- **Zachary Wrensch**
 
 ## Former Undergraduate Researchers
 
