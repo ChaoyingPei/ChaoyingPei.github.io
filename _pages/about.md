@@ -8,9 +8,9 @@ redirect_from:
 ---
 
 <div class="cp-intro" style="border-bottom:1px solid #dce5df;padding-bottom:22px;margin-bottom:24px">
-  <p class="cp-eyebrow" style="color:#527062;font-size:12px;letter-spacing:1.5px">AEROSPACE · ROBOTICS · OPTIMIZATION</p>
-  <h1 style="font-size:clamp(30px,4vw,46px);line-height:1.15;color:#173a2c;margin:10px 0 14px">Intelligent autonomy for complex systems.</h1>
-  <p class="cp-lead">We develop optimization and control methods that connect mathematical foundations with autonomous aerospace and robotic systems.</p>
+  <p class="cp-eyebrow" style="color:#527062;font-size:12px;letter-spacing:1.5px">MISSOURI S&T · ISS LAB</p>
+  <h1 style="font-size:clamp(30px,4vw,46px);line-height:1.15;color:#173a2c;margin:10px 0 14px">Intelligent Space Systems Lab</h1>
+  <p class="cp-lead">The Intelligent Space Systems (ISS) Lab develops optimization and control methods that connect mathematical foundations with autonomous aerospace and robotic systems.</p>
   <p class="cp-links"><a href="/research/">Explore research</a> · <a href="/team/">Meet the team</a> · <a href="/publications/">Publications</a></p>
 </div>
 
