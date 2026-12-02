@@ -37,9 +37,9 @@ Planetary rover navigation provides a motivating application for integrating per
 
 ### Planetary Rover Experimental Testbed
 
-<div class="cp-photo-grid">
-  <figure><img src="/images/rover-testbed.jpg" alt="Planetary rover in a Mars-analog terrain testbed" loading="lazy"><figcaption>Mars-analog terrain testbed.</figcaption></figure>
-  <figure><img src="/images/rover-platform.jpg" alt="Integrated four-wheel rover research platform" loading="lazy"><figcaption>Integrated rover research platform.</figcaption></figure>
+<div class="cp-gallery" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:650px">
+  <figure style="width:100%;margin:0"><img src="/images/rover-testbed.jpg" alt="Mars-analog terrain testbed" width="260" style="max-width:100%;max-height:340px;width:auto;object-fit:contain"><figcaption>Mars-analog terrain testbed.</figcaption></figure>
+  <figure style="width:100%;margin:0"><img src="/images/rover-platform.jpg" alt="Integrated four-wheel rover platform" width="260" style="max-width:100%;max-height:340px;width:auto;object-fit:contain"><figcaption>Integrated rover research platform.</figcaption></figure>
 </div>
 
 Our custom-built rover platform and Mars-analog terrain testbed support research in terrain perception, sensor fusion, and autonomous navigation.
