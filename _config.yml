@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Chaoying Pei/ Assistant Professor"
+title                    : "Chaoying Pei | Assistant Professor"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "personal description"
+name                     : &name "Chaoying Pei"
+description              : &description "Optimization, control, and autonomy for aerospace and robotic systems"
 url                      : https://ChaoyingPei.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ChaoyingPei/ChaoyingPei.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Chaoying Pei"
   avatar           : "pic.jpeg"
-  bio              : "Missouri University of Science and Technology"
+  bio              : "Assistant Professor of Aerospace Engineering, Missouri S&T"
   location         : "Rolla, MO, 65401"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
