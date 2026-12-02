@@ -22,6 +22,13 @@ Our work includes:
 
 Applications include swarm deployment and the coordination of large-scale aerospace systems.
 
+### Mean-Field Swarm Coordination
+
+<figure style="display:block;width:100%;max-width:600px;margin:1rem auto 1.5rem;text-align:center;">
+  <img src="/images/om-fw-pde.gif" alt="Animated comparison of occupation-measure Frank–Wolfe and PDE-based mean-field control for two-dimensional swarm navigation" width="560" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto;border:1px solid #e0e6e2;border-radius:5px;">
+  <figcaption style="font-size:0.8rem;color:#52635b;margin-top:0.5rem;">Two-dimensional swarm navigation around an obstacle: occupation-measure Frank–Wolfe (OM-FW) versus a PDE-based benchmark.</figcaption>
+</figure>
+
 ## Intelligent Robotics and Autonomous Systems
 
 Autonomous robots operating in uncertain environments must determine not only where to move, but also what information to acquire and how to use their limited onboard resources.
