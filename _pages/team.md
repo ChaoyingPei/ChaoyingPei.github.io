@@ -1,0 +1,31 @@
+---
+layout: single
+title: "Research Group"
+permalink: /team/
+author_profile: true
+---
+
+## Principal Investigator
+
+**Chaoying Pei, Ph.D.**  
+Assistant Professor, Department of Mechanical and Aerospace Engineering, Missouri S&T
+
+## Ph.D. Students
+
+- **Mina Khalilzadeh Fathi** — Joined the group in 2024. Research interests: spacecraft systems, swarm autonomy, and data-driven modeling.
+- **Tanishka Roy** — Joined the group in 2025. Research interests: autonomous robotics, multimodal perception, and terrain-aware navigation.
+
+## Undergraduate Researchers
+
+- **Jesse Ouyang**
+
+## Former Undergraduate Researchers
+
+- **Andrew Galinsky** — Graduated and transitioned to industry.
+- **Alex Guo** — Pursuing doctoral studies in another research group.
+
+## Join Us
+
+We welcome inquiries from prospective graduate and undergraduate students interested in optimization, control, autonomous robotics, and aerospace systems.
+
+Please contact [cpk4t@mst.edu](mailto:cpk4t@mst.edu) with your research interests and academic background.
