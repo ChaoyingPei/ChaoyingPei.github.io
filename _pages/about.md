@@ -44,7 +44,7 @@ I am an Assistant Professor in Mechanical and Aerospace Engineering at [Missouri
 ## Research in Practice
 
 <div class="cp-feature" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;align-items:center">
-  <img src="/images/rover-platform.jpg" alt="Integrated rover platform" width="280" style="max-width:100%;max-height:270px;width:auto;object-fit:contain;border-radius:5px">
+  <img src="/images/rover-testbed.png" alt="Planetary rover and Mars-analog terrain testbed" width="400" style="width:100%;height:auto;max-width:400px;border-radius:5px">
   <div><h3>Planetary rover autonomy</h3><p>Our integrated rover platform and Mars-analog testbed connect terrain perception and autonomous navigation research with physical experiments.</p><a href="/research/#planetary-rover-experimental-testbed">Explore the experimental platform →</a></div>
 </div>
 
