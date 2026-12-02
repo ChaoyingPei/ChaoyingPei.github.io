@@ -7,7 +7,7 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Chaoying Pei | Assistant Professor"
+title                    : "ISS Lab | Chaoying Pei"
 title_separator          : "-"
 name                     : &name "Chaoying Pei"
 description              : &description "Optimization, control, and autonomy for aerospace and robotic systems"
