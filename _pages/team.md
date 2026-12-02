@@ -12,7 +12,7 @@ Assistant Professor, Department of Mechanical and Aerospace Engineering, Missour
 
 ## Ph.D. Students
 
-- **Mina Khalilzadeh Fathi** — Joined the group in 2024. Research interests: spacecraft systems, swarm autonomy, and data-driven modeling.
+- **Mina Khalilzadeh Fathi** — Joined the group in 2024. Research interests: spacecraft dynamics and control, satellite mission planning, learning-enabled predictive control, and decision-making under uncertainty.
 - **Tanishka Roy** — Joined the group in 2025. Research interests: autonomous robotics, multimodal perception, and terrain-aware navigation.
 
 ## Incoming Master's Students
