@@ -33,9 +33,9 @@ redirect_from:
 
 ## Latest News
 
-- **2026 · Funding** — MOSGC supports autonomous lunar ice prospecting.
-- **2026 · Funding** — MOSGC supports undergraduate research in planetary rover navigation.
-- **2026 · Publication** — Our occupation-measure and Frank–Wolfe work appears in ACC.
+- **2026 · Funding** — NASA Missouri Space Grant Consortium (MOSGC) awards funding for “From Multi-Terrain Robotics to Autonomous Lunar Ice Prospecting.”
+- **2026 · Funding** — NASA Missouri Space Grant Consortium (MOSGC) awards funding for “Terrain-Adaptive Planetary Rover Navigation for Undergraduate Research Training.”
+- **2026 · Publication** — “Convexifying Mean-Field Control: An Occupation-Measure and Frank–Wolfe Approach” appears in the American Control Conference (ACC) proceedings.
 
 <details class="iss-news-archive" style="margin:16px 0">
 <summary style="cursor:pointer;color:#245a46;font-weight:600">View all funding and publication news</summary>
