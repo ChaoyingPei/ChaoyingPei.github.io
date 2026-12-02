@@ -8,6 +8,6 @@ main:
   - title: "Team"
     url: /team/
   - title: "News"
-    url: /news/
+    url: /#latest-news
   - title: "CV"
     url: /cv/
