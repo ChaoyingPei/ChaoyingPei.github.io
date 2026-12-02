@@ -1,49 +1,51 @@
 ---
-layout: archive
-title: "CV"
+layout: single
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
-{% include base_path %}
-[Download CV here](http://ChaoyingPei.github.io/files/CV.pdf)
 
-Education
-======
-* B.S. in School of Instrumentation and Optoelectronic Engineering, Beihang University, 2011~2015
-* M.S. in School of Instrumentation and Optoelectronic Engineering, Beihang University, 2015~2018
-* Ph.D in School of Aeronautics and Astronautics Engineering, Purdue University, 2018 (expected)
+## Education
 
-Work experience
-======
-* 01/2020-Present: Research Assistant, Department of Aeronautics and Astronautics, Purdue University
+- **Ph.D., Aeronautics and Astronautics Engineering**, Purdue University, 2020–2024. Advisor: Ran Dai. Dissertation: *Multi-phase Optimization for Mixed-Integer Optimal Control*.
+- Doctoral studies, Mechanical and Aerospace Engineering, Ohio State University, January–September 2020 (transferred to Purdue University).
+- **M.Eng., Inertial Technology and Navigation Instruments**, Beihang University, 2015–2018.
+- **B.Eng., Instrumentation and Optoelectronic Engineering**, Beihang University, 2011–2015.
 
-* 01/2018-01/2020: Planning and Control Algorithms Engineer, Baidu Inc, P.R.China 
+## Academic and Professional Appointments
 
-* 09/2015-01/2018: Research Assistant, Department of Instrumentation and Optoelectronic, Beihang University, Beijing, P.R.China
+- **Assistant Professor**, Department of Mechanical and Aerospace Engineering, Missouri S&T, 2024–Present.
+- **Research Assistant**, School of Aeronautics and Astronautics, Purdue University, 2020–2024.
+- **Planning and Control Algorithms Engineer**, Baidu Inc., 2018–2020.
 
-Talks
-======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
+## Awards and Honors
 
-Publications
-======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-Paper Review: 
+- 2025 — Excellent Reviewer, *Journal of Guidance, Control, and Dynamics*.
+- 2024 — Best Paper Award, *Journal of Aerospace Engineering*, for “Optimal abort guidance and experimental verification based on feature learning.”
+- 2024 — CPS Rising Stars Award.
+- 2022 — Bilsland Dissertation Fellowship, Purdue University.
 
-2021-2023 American Control Conference (ACC)
+## Research Funding
 
-2021-2022 IEEE Conference on Decision and Control (CDC)
+- 2026 — *Building an Intelligent and Autonomous Path Planning System for Mars Rover Using Multi-Modal Data Fusion and Transfer Learning*. Research and Innovation Seed Funding Program, Missouri S&T. PI; $15,000.
+- 2026 — *Terrain-Adaptive Planetary Rover Navigation for Undergraduate Research Training*. NASA Missouri Space Grant Consortium. PI; $6,000.
 
-Journal of Guidance, Control, and Dynamics
+## Publications
 
-IEEE Transactions on Aerospace and Electronic Systems
+See the complete [Publications](/publications/) page and [Google Scholar](https://scholar.google.com/citations?user=avjebJEAAAAJ).
 
+## Professional Service
+
+- Reviewer, American Control Conference (2021–2025).
+- Reviewer, IEEE Conference on Decision and Control (2021–2023).
+- Reviewer, *Journal of Guidance, Control, and Dynamics*.
+- Reviewer, *IEEE Transactions on Aerospace and Electronic Systems*.
+- Volunteer Organizer, IEEE Conference on Decision and Control (2021).
+
+## Professional Memberships
+
+- American Institute of Aeronautics and Astronautics (AIAA), since 2021.
+- Institute of Electrical and Electronics Engineers (IEEE), since 2022.
+- Society of Women Engineers (SWE).
