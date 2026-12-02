@@ -64,6 +64,15 @@ Research topics include:
 
 These applications motivate new optimization and control problems while providing opportunities to evaluate fundamental methods in realistic mission settings.
 
+### Intelligent Satellite Tasking for Maritime Surveillance
+
+We investigate sequential allocation of limited optical imaging resources under uncertain vessel locations and intermittent observation opportunities, using certified policy improvement to support satellite tasking decisions.
+
+<figure style="display:block;width:100%;max-width:780px;margin:1rem auto 1.5rem;text-align:center;">
+  <a href="/images/dark-tanker.png"><img src="/images/dark-tanker.png" alt="Simulated optical satellite tasking comparison between Greedy, PriceGreedy and CertSwitch" width="760" style="display:block;width:100%;max-width:760px;height:auto;margin:0 auto;border-radius:5px;"></a>
+  <figcaption style="font-size:0.8rem;color:#52635b;margin-top:0.5rem;">Illustrative simulated satellite imaging sequences comparing Greedy, PriceGreedy, and CertSwitch under a limited imaging budget. Click to enlarge.</figcaption>
+</figure>
+
 ## Collaboration
 
 We welcome interdisciplinary collaborations in optimization, control, robotics, and aerospace systems. For related work, see our [Publications](/publications/).
