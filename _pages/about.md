@@ -37,30 +37,28 @@ redirect_from:
 - **2026 · Funding** — MOSGC supports undergraduate research in planetary rover navigation.
 - **2026 · Publication** — Our occupation-measure and Frank–Wolfe work appears in ACC.
 
-<details markdown="1">
+<details class="iss-news-archive" style="margin:16px 0">
 <summary style="cursor:pointer;color:#245a46;font-weight:600">View all funding and publication news</summary>
-
-Research funding and publications from the ISS Lab and its collaborators.
-
-## 2026
-
-- **2026 · Funding** — NASA Missouri Space Grant Consortium (FY2026 Affiliate Award Competition) supports our project, “From Multi-Terrain Robotics to Autonomous Lunar Ice Prospecting.”
-- **2026 · Funding** — NASA Missouri Space Grant Consortium (Affiliates Award Competition for Student-only Funding) supports “Terrain-Adaptive Planetary Rover Navigation for Undergraduate Research Training.”
-- **2026 · Publication** — “Convexifying mean-field control: An occupation-measure and Frank–Wolfe approach” appears in the American Control Conference (ACC) proceedings.
-
-## 2025
-
-- **2025 · Publication** — “Optimizing UAV swarm deployment for efficient communication signal strength alignment in disaster scenarios” appears in the AIAA AVIATION Forum and ASCEND proceedings.
-- **2025 · Publication** — “Few-shot learning-enhanced tiered path planning for Mars rover navigation” appears in the ACC proceedings.
-- **2025 · Publication** — “Multiphase iterative algorithm for mixed-integer optimal control” appears in the Journal of Guidance, Control, and Dynamics.
-- **2025 · Publication** — “A policy approximation method based on tensor decomposition for real-time fuel-optimal powered descent guidance” appears in the AIAA SciTech Forum proceedings.
-
-## Additional Research Funding
-
-- **Funding** — Missouri S&T's OVCRI Research and Innovation Seed Funding Program supports “Building an Intelligent and Autonomous Path Planning System for Mars Rover Using Multi-Modal Data Fusion and Transfer Learning.”
-
-For a complete list, see [Publications](/publications/) and [Research Funding](/cv/#research-funding).
-
+<div style="padding:12px 0">
+<h3>2026</h3>
+<ul>
+<li><strong>2026 · Funding</strong> — NASA Missouri Space Grant Consortium (FY2026 Affiliate Award Competition) supports our project, “From Multi-Terrain Robotics to Autonomous Lunar Ice Prospecting.”</li>
+<li><strong>2026 · Funding</strong> — NASA Missouri Space Grant Consortium (Affiliates Award Competition for Student-only Funding) supports “Terrain-Adaptive Planetary Rover Navigation for Undergraduate Research Training.”</li>
+<li><strong>2026 · Publication</strong> — “Convexifying mean-field control: An occupation-measure and Frank–Wolfe approach” appears in the American Control Conference (ACC) proceedings.</li>
+</ul>
+<h3>2025</h3>
+<ul>
+<li><strong>2025 · Publication</strong> — “Optimizing UAV swarm deployment for efficient communication signal strength alignment in disaster scenarios” appears in the AIAA AVIATION Forum and ASCEND proceedings.</li>
+<li><strong>2025 · Publication</strong> — “Few-shot learning-enhanced tiered path planning for Mars rover navigation” appears in the ACC proceedings.</li>
+<li><strong>2025 · Publication</strong> — “Multiphase iterative algorithm for mixed-integer optimal control” appears in the Journal of Guidance, Control, and Dynamics.</li>
+<li><strong>2025 · Publication</strong> — “A policy approximation method based on tensor decomposition for real-time fuel-optimal powered descent guidance” appears in the AIAA SciTech Forum proceedings.</li>
+</ul>
+<h3>Additional Research Funding</h3>
+<ul>
+<li><strong>Funding</strong> — Missouri S&amp;T's OVCRI Research and Innovation Seed Funding Program supports “Building an Intelligent and Autonomous Path Planning System for Mars Rover Using Multi-Modal Data Fusion and Transfer Learning.”</li>
+</ul>
+<p>See <a href="/publications/">Publications</a> and <a href="/cv/#research-funding">Research Funding</a>.</p>
+</div>
 </details>
 
 ## About the PI
