@@ -115,13 +115,38 @@ html body .page__content img.iss-rover-research { max-width:550px !important; ma
 .page__content details { margin:1rem 0; }
 @media(max-width:600px) { .iss-research-grid { grid-template-columns:1fr !important; } .iss-research-tile img { height:180px !important; } }
 
-/* ISS Lab atmospheric background */
-html body { background: radial-gradient(ellipse at 95% 0%, #dce9de 0%, transparent 42%), radial-gradient(ellipse at 0% 80%, #e5eee6 0%, transparent 45%), linear-gradient(135deg,#fafbf8,#f3f6f1) !important; background-attachment:fixed !important; }
-html body .masthead, html body .greedy-nav { background:rgba(250,252,249,.94) !important; }
-html body .page { background:rgba(255,255,255,.88); border:1px solid #e0e8df; border-radius:12px; padding:clamp(16px,3vw,36px); box-sizing:border-box; }
-html body .iss-intro { background: radial-gradient(ellipse at 100% 0%, #dcebe1, transparent 75%), linear-gradient(115deg,#f8faf6,#eff5ef); border-radius:8px; padding:24px !important; }
-html body .iss-research-tile { background:#fff; }
-html body .page__footer { background:rgba(232,240,233,.85); }
-@media(max-width:600px) { html body .page { padding:16px; } }
+/* ISS Lab — deep-space blue visual identity */
+:root { --iss-navy:#101f35; --iss-blue:#285980; --iss-text:#26364a; --iss-rule:#d9e3ee; }
+html { background:#e9eff6 !important; }
+html body { background:linear-gradient(180deg,#dfe8f3 0%,#f1f5fa 520px,#edf2f8 100%) !important; color:#26364a !important; }
+html body .masthead,html body .greedy-nav { background:#101f35 !important; border-color:#263e59 !important; }
+html body .masthead { border-bottom:3px solid #456b90 !important; }
+html body .greedy-nav .visible-links a,html body .greedy-nav > a,html body .masthead__menu-item a { color:#f4f7fc !important; }
+html body .greedy-nav .visible-links a:before { background:#9bbfe6 !important; }
+html body .greedy-nav button { background:#294564 !important; }
+html body .greedy-nav .hidden-links { background:#142840 !important; border-color:#45617e !important; }
+html body .greedy-nav .hidden-links a { color:#fff !important; }
+html body .greedy-nav .hidden-links:after { border-bottom-color:#142840 !important; }
+html body .page { background:#fff; border:1px solid #d9e3ee; border-radius:6px; padding:clamp(16px,3vw,32px); box-sizing:border-box; }
+html body .page__content { color:#26364a !important; }
+html body .page__content h2,html body .page__content h3,html body .page__title,html body .author__name { color:#142b46 !important; border-color:#d9e3ee; }
+html body .page__content a:not(.btn),html body .sidebar a { color:#285980; }
+html body .page__content a:not(.btn):hover { color:#17416b; }
+html body .iss-intro { position:relative; isolation:isolate; overflow:hidden; background:radial-gradient(ellipse at 105% 0%,#365c85 0%,transparent 62%),linear-gradient(125deg,#0e1c30,#1b3554) !important; border:1px solid #274460 !important; border-radius:6px; padding:clamp(22px,4vw,38px) !important; }
+html body .iss-intro:before { content:""; position:absolute; z-index:-1; pointer-events:none; right:-100px; top:-138px; width:390px; height:390px; border:1px solid rgba(167,202,236,.22); border-radius:50%; box-shadow:0 0 0 32px rgba(167,202,236,.045),0 0 0 64px rgba(167,202,236,.035),0 0 0 96px rgba(167,202,236,.025); }
+html body .iss-intro h1 { font-family:Inter,"Avenir Next",Arial,sans-serif !important; color:#fff !important; font-weight:600 !important; letter-spacing:-.045em !important; font-size:clamp(29px,4vw,44px) !important; line-height:1.14 !important; }
+html body .iss-intro p { color:#d8e6f4 !important; }
+html body .iss-intro p:first-child { color:#aec8e2 !important; }
+html body .iss-intro a:not(.btn) { color:#e1efff !important; font-weight:500; }
+html body .iss-intro a:hover { color:#fff !important; }
+html body .iss-research-tile { background:#fff; border:1px solid #d9e3ee !important; border-radius:6px !important; }
+html body .iss-research-tile img { background:#f0f4f9 !important; }
+html body .iss-research-tile small { color:#456b90 !important; font-weight:600; }
+html body .iss-research-tile h3 { color:#142b46 !important; }
+html body .iss-research-tile:hover { border-color:#6b92b8 !important; box-shadow:0 5px 18px rgba(16,31,53,.1); }
+html body .iss-news-archive summary { color:#285980 !important; }
+html body .page__footer { background:#14253c !important; color:#c9d8e7 !important; }
+html body .page__footer a,html body .page__footer .fas,html body .page__footer .fab { color:#dbe9f7 !important; }
+@media(max-width:600px) { html body .page { padding:16px; } html body .iss-intro { padding:24px !important; } }
 
 </style>
