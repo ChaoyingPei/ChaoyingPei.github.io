@@ -33,6 +33,7 @@ redirect_from:
 
 ## Latest News
 
+- **December 2026 · Publication** — “Budgeted Optical Tasking for Dark Tankers: Certified Policy Improvement” has been accepted for publication in IEEE Control Systems Letters (L-CSS). Congratulations to Mina!
 - **2026 · Funding** — NASA Missouri Space Grant Consortium (MOSGC) awards funding for “From Multi-Terrain Robotics to Autonomous Lunar Ice Prospecting.”
 - **2026 · Funding** — NASA Missouri Space Grant Consortium (MOSGC) awards funding for “Terrain-Adaptive Planetary Rover Navigation for Undergraduate Research Training.”
 - **2026 · Publication** — “Convexifying Mean-Field Control: An Occupation-Measure and Frank–Wolfe Approach” appears in the American Control Conference (ACC) proceedings.
@@ -42,6 +43,7 @@ redirect_from:
 <div style="padding:12px 0">
 <h3>2026</h3>
 <ul>
+<li><strong>December 2026 · Publication</strong> — “Budgeted Optical Tasking for Dark Tankers: Certified Policy Improvement” accepted in IEEE Control Systems Letters (L-CSS).</li>
 <li><strong>2026 · Funding</strong> — NASA Missouri Space Grant Consortium (FY2026 Affiliate Award Competition) supports our project, “From Multi-Terrain Robotics to Autonomous Lunar Ice Prospecting.”</li>
 <li><strong>2026 · Funding</strong> — NASA Missouri Space Grant Consortium (Affiliates Award Competition for Student-only Funding) supports “Terrain-Adaptive Planetary Rover Navigation for Undergraduate Research Training.”</li>
 <li><strong>2026 · Publication</strong> — “Convexifying mean-field control: An occupation-measure and Frank–Wolfe approach” appears in the American Control Conference (ACC) proceedings.</li>
