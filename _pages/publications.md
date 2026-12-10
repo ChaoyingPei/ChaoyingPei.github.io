@@ -14,15 +14,16 @@ author_profile: true
 
 ## Journal Articles
 
-1. **C. Pei**, S. You, Y. Di, and R. Dai, “Multiphase iterative algorithm for mixed-integer optimal control,” *Journal of Guidance, Control, and Dynamics*, 48(4), 757–770, 2025.
-2. V. Kenny, S. You, **C. Pei**, et al., “Optimal abort guidance and experimental verification based on feature learning,” *Journal of Aerospace Engineering*, 37(2), 04023124, 2024. **Best Paper Award.**
-3. **C. Pei**, C. Wan, R. Dai, and J. R. Rea, “A hybrid ADMM for six-degree-of-freedom entry trajectory optimization based on dual quaternions,” *IEEE Transactions on Aerospace and Electronic Systems*, 2022.
-4. **C. Pei**, S. You, C. Sun, and R. Dai, “Distributed optimization for rank-constrained semidefinite programs,” *IEEE Control Systems Letters*, 7, 103–108, 2022.
-5. Q. Zhang, X. Wang, X. Xiao, and **C. Pei**, “Design of a fault detection and diagnose system for intelligent unmanned aerial vehicle navigation system,” *Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science*, 233(6), 2170–2176, 2019.
-6. **C. Pei**, J. Zhang, X. Wang, and Q. Zhang, “Research of a non-linearity control algorithm for UAV target tracking based on fuzzy logic systems,” *Microsystem Technologies*, 24, 2237–2252, 2018.
-7. Q. Zhang, X. Wang, S. Wang, and **C. Pei**, “Application of improved fast dynamic Allan variance for the characterization of MEMS gyroscope on UAV,” *Journal of Sensors*, 2018.
-8. S. Wang, J. Zhang, Q. Zhang, and **C. Pei**, “An innovative fuzzy backstepping sliding mode controller for a tri-rotor unmanned aerial vehicle,” *Microsystem Technologies*, 23, 5621–5630, 2017.
-9. Y. Zhang, Y. Guo, K. Li, **C. Pei**, and M. Li, “Error-compensation method for inclination measurement under the influence of the dynamic interference,” *IEEE Sensors Journal*, 16(3), 734–741, 2015.
+1. M. Khalilzadeh Fath and **C. Pei**, “Budgeted Optical Tasking for Dark Tankers: Certified Policy Improvement,” *IEEE Control Systems Letters*, accepted, 2026.
+2. **C. Pei**, S. You, Y. Di, and R. Dai, “Multiphase iterative algorithm for mixed-integer optimal control,” *Journal of Guidance, Control, and Dynamics*, 48(4), 757–770, 2025.
+3. V. Kenny, S. You, **C. Pei**, et al., “Optimal abort guidance and experimental verification based on feature learning,” *Journal of Aerospace Engineering*, 37(2), 04023124, 2024. **Best Paper Award.**
+4. **C. Pei**, C. Wan, R. Dai, and J. R. Rea, “A hybrid ADMM for six-degree-of-freedom entry trajectory optimization based on dual quaternions,” *IEEE Transactions on Aerospace and Electronic Systems*, 2022.
+5. **C. Pei**, S. You, C. Sun, and R. Dai, “Distributed optimization for rank-constrained semidefinite programs,” *IEEE Control Systems Letters*, 7, 103–108, 2022.
+6. Q. Zhang, X. Wang, X. Xiao, and **C. Pei**, “Design of a fault detection and diagnose system for intelligent unmanned aerial vehicle navigation system,” *Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science*, 233(6), 2170–2176, 2019.
+7. **C. Pei**, J. Zhang, X. Wang, and Q. Zhang, “Research of a non-linearity control algorithm for UAV target tracking based on fuzzy logic systems,” *Microsystem Technologies*, 24, 2237–2252, 2018.
+8. Q. Zhang, X. Wang, S. Wang, and **C. Pei**, “Application of improved fast dynamic Allan variance for the characterization of MEMS gyroscope on UAV,” *Journal of Sensors*, 2018.
+9. S. Wang, J. Zhang, Q. Zhang, and **C. Pei**, “An innovative fuzzy backstepping sliding mode controller for a tri-rotor unmanned aerial vehicle,” *Microsystem Technologies*, 23, 5621–5630, 2017.
+10. Y. Zhang, Y. Guo, K. Li, **C. Pei**, and M. Li, “Error-compensation method for inclination measurement under the influence of the dynamic interference,” *IEEE Sensors Journal*, 16(3), 734–741, 2015.
 
 ## Conference Proceedings
 
